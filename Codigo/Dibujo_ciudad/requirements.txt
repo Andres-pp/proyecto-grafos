@@ -1,0 +1,5 @@
+# Librerías de Python para el dibujo de la red (Ciudad_red.py). Necesita Python 3.12 o superior.
+ursina==8.3.0
+networkx>=3.0
+scipy>=1.10
+pillow>=10.0
